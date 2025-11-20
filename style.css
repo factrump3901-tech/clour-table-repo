@@ -1,0 +1,61 @@
+/* * body {
+    font-family: Arial;
+    padding: 20px;
+} */
+
+
+h1 {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.shades {
+  display: flex;
+  gap: 4px;
+}
+
+
+.box {
+  width: 400px;
+  height: 80px;
+}
+
+.shade11 {
+  background: #F8F0FF;
+}
+
+.shade12 {
+  background: #EEDCFF;
+}
+
+.shade13 {
+  background: #E2C4FF;
+}
+
+.shade14 {
+  background: #D6A9FF;
+}
+
+.shade15 {
+  background: #C78FFF;
+}
+
+.shade16 {
+  background: #B46EFF;
+}
+
+.shade17 {
+  background: #9E4CFF;
+}
+
+.shade18 {
+  background: #7E2BDB;
+}
+
+.shade19 {
+  background: #5B1A9A;
+}
+
+.shade20 {
+  background: #3A0D66;
+}
